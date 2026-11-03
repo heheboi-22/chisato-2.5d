@@ -261,7 +261,7 @@ function fetchSource(path){
     return r.arrayBuffer();
   };
 }
-const SAMPLE_FILES={B:'chisato_b.psd',AN:'anisphia.psd'};
+const SAMPLE_FILES={B:'chisato_b.psd',AN:'anisphia.psd',FF:'firefly.psd'};
 function loadSample(key='B'){const filename=SAMPLE_FILES[key];if(filename)return loadModel(fetchSource(filename),filename);}
 document.querySelectorAll('[data-sample]').forEach(button=>button.addEventListener('click',()=>loadSample(button.dataset.sample)));
 (function(){const miss=[];
