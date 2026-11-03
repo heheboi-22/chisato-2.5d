@@ -1349,7 +1349,7 @@ if(OBS_MODE){
     if(layers.length||relayLoadingId)return;   // a model arrived from the editor meanwhile
     const path=RT.safeRelativePath(QUERY.get('model')||'','.psd');
     if(path)await loadModel(fetchSource(path),path.split('/').pop(),{relay:false});
-    else await loadSample('B');
+    else await loadSample('FF');
   })();
 }else{
   sync.startPolling();
