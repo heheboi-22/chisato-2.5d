@@ -1,0 +1,24 @@
+
+module comfy-ssh 1.0;
+
+require {
+	type NetworkManager_dispatcher_t;
+	type setroubleshootd_t;
+	type NetworkManager_dispatcher_chronyc_t;
+	type init_t;
+	type ssh_exec_t;
+	class capability { sys_admin sys_resource };
+	class file execute;
+}
+
+#============= NetworkManager_dispatcher_chronyc_t ==============
+allow NetworkManager_dispatcher_chronyc_t self:capability { sys_admin sys_resource };
+
+#============= NetworkManager_dispatcher_t ==============
+allow NetworkManager_dispatcher_t self:capability { sys_admin sys_resource };
+
+#============= init_t ==============
+allow init_t ssh_exec_t:file execute;
+
+#============= setroubleshootd_t ==============
+allow setroubleshootd_t self:capability { sys_admin sys_resource };
