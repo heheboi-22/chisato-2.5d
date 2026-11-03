@@ -1355,7 +1355,7 @@ if(OBS_MODE){
   sync.startPolling();
   if(CAMERA_MODE)setAuto('cam',true);
   // chisato-2.5d: open the bundled model straight away (?model= picks another).
-  {const path=RT.safeRelativePath(QUERY.get('model')||SAMPLE_FILES.B,'.psd');
+  {const path=RT.safeRelativePath(QUERY.get('model')||SAMPLE_FILES.FF,'.psd');
    if(path)loadModel(fetchSource(path),path.split('/').pop());}
 }
 requestAnimationFrame(tick);
