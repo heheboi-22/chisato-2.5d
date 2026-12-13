@@ -1255,6 +1255,7 @@ function animate(now,dt){
   if(irisBounceT>=0){irisBounceT+=dt;if(irisBounceT>0.52)irisBounceT=-1;}
   if(auto.mic&&mic.active)tgt.mouthOpen=Math.max(tgt.mouthOpen,micLevel);
   if(remoteMicLive)tgt.mouthOpen=Math.max(tgt.mouthOpen,remoteMic);
+  if(typeof window.__audioMouth==='number')tgt.mouthOpen=Math.max(tgt.mouthOpen,clamp(window.__audioMouth,0,1));
   const kSmooth=1-Math.exp(-dt*14);
   for(const k in cur){tgt[k]=RT.clamp(tgt[k],...parameterRanges[k]);cur[k]+=(tgt[k]-cur[k])*kSmooth;}
   const e=Object.assign({},cur);

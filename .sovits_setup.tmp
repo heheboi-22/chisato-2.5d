@@ -1,0 +1,16 @@
+WAVS=0
+[10/120] ok=10 total=0.67m last=4.13s
+[20/120] ok=20 total=1.35m last=3.72s
+[30/120] ok=30 total=2.00m last=3.58s
+[40/120] ok=40 total=2.64m last=2.93s
+[50/120] ok=50 total=3.26m last=3.58s
+=== PRETRAINED ASSETS ===
+total 12
+drwxr-xr-x  2 root root 4096 Nov 30 15:05 .
+drwxr-xr-x 14 root root 4096 Nov 30 15:05 ..
+-rw-r--r--  1 root root   13 Nov 30 15:05 .gitignore
+=== MODELSPACE / HF CACHE ===
+/root/chisato-tts-train/GPT-SoVITS
+/root/chisato-tts-train/GPT-SoVITS/GPT_SoVITS
+
+ERR:

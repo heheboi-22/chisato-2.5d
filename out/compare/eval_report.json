@@ -1,0 +1,102 @@
+{
+  "ref_audio": "/root/chisato-tts-train/dataset_raw/wavs/chisato_en_0001.wav",
+  "ref_stats": {
+    "sr": 44100,
+    "duration_s": 4.644,
+    "rms_dbfs": -14.88,
+    "peak": 0.7929,
+    "silence_ratio": 0.135,
+    "f0_mean_hz": 288.4,
+    "f0_std_hz": 91.1
+  },
+  "cases": [
+    {
+      "tag": "01_cheerful",
+      "target_text": "Oh! Look who finally showed up! I saved the last slice of strawberry cake just for you!",
+      "gsv_transcript": "Oh, look who finally showed up! I saved the last slice of strawberry cake just for you!",
+      "gsv_wer": 0.0,
+      "fish_transcript": "Oh, look who finally showed up! I saved the last slice of strawberry cake just for you!",
+      "fish_wer": 0.0,
+      "sim_gsv_vs_ref": 0.8669,
+      "sim_fish_vs_ref": 0.8826,
+      "sim_gsv_vs_fish": 0.902,
+      "gsv_stats": {
+        "sr": 32000,
+        "duration_s": 5.4,
+        "rms_dbfs": -15.64,
+        "peak": 0.9204,
+        "silence_ratio": 0.176,
+        "f0_mean_hz": 347.4,
+        "f0_std_hz": 116.1
+      },
+      "fish_stats": {
+        "sr": 44100,
+        "duration_s": 5.666,
+        "rms_dbfs": -14.3,
+        "peak": 0.8847,
+        "silence_ratio": 0.127,
+        "f0_mean_hz": 349.7,
+        "f0_std_hz": 96.4
+      }
+    },
+    {
+      "tag": "02_tech_update",
+      "target_text": "Good news! The local voice model finished training in under five minutes and runs smoothly on four gigabytes of memory.",
+      "gsv_transcript": "Good news! The local voice model finished training in under 5 minutes and runs smoothly on for gigabytes of memory.",
+      "gsv_wer": 0.1,
+      "fish_transcript": "Good news! The local voice model finished training in under five minutes and runs smoothly on four gigabytes of memory!",
+      "fish_wer": 0.0,
+      "sim_gsv_vs_ref": 0.8735,
+      "sim_fish_vs_ref": 0.8601,
+      "sim_gsv_vs_fish": 0.8898,
+      "gsv_stats": {
+        "sr": 32000,
+        "duration_s": 7.08,
+        "rms_dbfs": -15.07,
+        "peak": 0.9375,
+        "silence_ratio": 0.146,
+        "f0_mean_hz": 332.6,
+        "f0_std_hz": 110.4
+      },
+      "fish_stats": {
+        "sr": 44100,
+        "duration_s": 6.687,
+        "rms_dbfs": -13.67,
+        "peak": 0.7881,
+        "silence_ratio": 0.031,
+        "f0_mean_hz": 353.5,
+        "f0_std_hz": 103.6
+      }
+    },
+    {
+      "tag": "03_warm_chat",
+      "target_text": "Hey, don't stress too much about tomorrow. Take a quick breather, grab some tea, and we'll figure it out together.",
+      "gsv_transcript": "Hey, don't stress too much about tomorrow. Take a quick breather, grab some tea, and we'll figure it out together!",
+      "gsv_wer": 0.0,
+      "fish_transcript": "Hey, don't stress too much about tomorrow. Take a quick breather, grab some tea, and we'll figure it out together.",
+      "fish_wer": 0.0,
+      "sim_gsv_vs_ref": 0.8642,
+      "sim_fish_vs_ref": 0.8979,
+      "sim_gsv_vs_fish": 0.8361,
+      "gsv_stats": {
+        "sr": 32000,
+        "duration_s": 7.4,
+        "rms_dbfs": -15.61,
+        "peak": 0.9409,
+        "silence_ratio": 0.252,
+        "f0_mean_hz": 338.6,
+        "f0_std_hz": 113.1
+      },
+      "fish_stats": {
+        "sr": 44100,
+        "duration_s": 6.502,
+        "rms_dbfs": -14.38,
+        "peak": 0.8247,
+        "silence_ratio": 0.048,
+        "f0_mean_hz": 339.5,
+        "f0_std_hz": 101.9
+      }
+    }
+  ],
+  "spectrogram_png": "/root/chisato-tts-train/compare_out/compare_spectrograms.png"
+}

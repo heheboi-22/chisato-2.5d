@@ -1,0 +1,55 @@
+/root/cloning:
+total 548
+drwxr-xr-x  7 root root   4096 Nov 10 08:17 .
+drwx------ 76 root root  12288 Nov 27 03:28 ..
+drwxr-xr-x  2 root root 417792 Nov 15 01:55 cas
+-rw-r--r--  1 root root  33585 Nov 30 14:17 clean-remotion.log
+-rwxr-xr-x  1 root root   1429 Nov 10 07:56 clean-remotion.sh
+drwxr-xr-x  6 root root   4096 Nov 10 03:52 kit
+-rw-r--r--  1 root root  54254 Nov  6 15:31 render.log
+drwxr-xr-x  3 root root   4096 Nov 15 02:16 runs
+drwxr-xr-x  2 root root   4096 Nov 12 06:56 slots
+drwxr-xr-x  3 root root   4096 Nov  9 16:11 tune-eks3
+
+/root/eksperimen-cloning:
+total 36
+drwxr-xr-x  6 root root  4096 Nov  6 18:38 .
+drwx------ 76 root root 12288 Nov 27 03:28 ..
+drwxr-xr-x  4 root root  4096 Nov  8 00:24 channels
+-rw-r--r--  1 root root   882 Nov  6 16:10 fetch.log
+drwxr-xr-x  3 root root  4096 Nov  6 16:06 kit
+drwxr-xr-x  3 root root  4096 Nov  5 21:43 scripts
+drwxr-xr-x  3 root root  4096 Nov  6 18:38 styles
+
+/root/tts:
+total 61776
+drwxr-xr-x  3 root root     4096 Nov 12 07:09 .
+drwx------ 76 root root    12288 Nov 27 03:28 ..
+-rw-r--r--  1 root root 63221984 Nov 12 07:09 en_US-ryan-medium.onnx
+-rw-r--r--  1 root root     5466 Nov 12 07:09 en_US-ryan-medium.onnx.json
+drwxr-xr-x  5 root root     4096 Nov 12 07:09 venv
+===CONDA===
+/root/.cache/conda
+/opt:
+total 24
+drwxr-xr-x  6 root root 4096 Nov 11 06:45 .
+drwxr-xr-x 20 root root 4096 Nov 30 08:04 ..
+lrwxrwxrwx  1 root root   28 Oct 30 17:56 blender -> /opt/blender-5.2.3-linux-x64
+drwxr-xr-x  5 root root 4096 Oct 22 08:03 blender-5.2.3-linux-x64
+drwx--x--x  4 root root 4096 Jun  9 08:12 containerd
+drwxr-xr-x  6 1001 1001 4096 Jan 12  2026 node-v24.13.0-linux-x64
+drwxr-xr-x  6 root root 4096 Oct 30 06:07 node24
+
+/root/.local/bin:
+total 37240
+drwxr-xr-x 2 root root     4096 Nov  1 00:37 .
+drwxr-xr-x 5 root root     4096 Feb 13  2026 ..
+lrwxrwxrwx 1 root root       41 Feb 13  2026 claude -> /root/.local/share/claude/versions/2.1.41
+-rw-r--r-- 1 root root      328 Nov  1 00:37 env
+-rw-r--r-- 1 root root      165 Nov  1 00:37 env.fish
+-rwxr-xr-x 1 root root 37784096 Oct 27 00:28 uv
+-rwxr-xr-x 1 root root   330448 Oct 27 00:28 uvx
+===PY===
+Python 3.13.3
+
+STDERR:
